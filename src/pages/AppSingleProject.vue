@@ -1,13 +1,13 @@
 <script>
 import axios from "axios";
-import AppJumbostronz from "../components/AppJumbostronz.vue";
+import AppJumbotron from "../components/AppJumbotron.vue";
 
 export default
     {
         name: 'AppSingleProject',
         components:
         {
-            AppJumbostronz,
+            AppJumbotron,
         },
         data() {
             return {
@@ -43,7 +43,7 @@ export default
 </script>
 
 <template>
-    <AppJumbostronz :page-title="'PROJECT - ' + $project.title" link="projects" btn-title="Projects" />
+    <AppJumbotron :page-title="'PROJECT - ' + $project.title" link="projects" btn-title="Projects" />
     <div class="container py-5">
         <div class="row">
             <div class="col">

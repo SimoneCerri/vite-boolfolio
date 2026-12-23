@@ -1,18 +1,18 @@
 <script>
-import AppJumbostronz from "../components/AppJumbostronz.vue";
+import AppJumbotron from "../components/AppJumbotron.vue";
 
 export default
     {
         name: 'AppHome',
         components:
         {
-            AppJumbostronz,
+            AppJumbotron,
         }
     }
 </script>
 
 <template>
-    <AppJumbostronz page-title="HOME" link="projects" btn-title="Projects" />
+    <AppJumbotron page-title="HOME" link="projects" btn-title="Projects" />
     <div class="jumbotron p-3 mb-4 bg-white rounded-3">
         <div class="container py-5 d-flex flex-column align-items-center gap-5">
             <div class="logo_laravel">

@@ -1,18 +1,18 @@
 <script>
-import AppJumbostronz from "../components/AppJumbostronz.vue";
+import AppJumbotron from "../components/AppJumbotron.vue";
 
 export default
     {
         name: 'AppAbout',
         components:
         {
-            AppJumbostronz,
+            AppJumbotron,
         }
     }
 </script>
 
 <template>
-    <AppJumbostronz page-title="ABOUT" link="contacts" btn-title="Contacts" />
+    <AppJumbotron page-title="ABOUT" link="contacts" btn-title="Contacts" />
 </template>
 
 <style></style>

@@ -1,7 +1,7 @@
 <script>
 import axios from 'axios';
 import ProjectCard from '../components/ProjectCard.vue';
-import AppJumbostronz from "../components/AppJumbostronz.vue";
+import AppJumbotron from "../components/AppJumbotron.vue";
 
 export default
     {
@@ -9,7 +9,7 @@ export default
         components:
         {
             ProjectCard,
-            AppJumbostronz,
+            AppJumbotron,
         },
         data() {
             return {
@@ -45,7 +45,7 @@ export default
 </script>
 
 <template>
-    <AppJumbostronz page-title="PROJECTS" link="about" btn-title="About" />
+    <AppJumbotron page-title="PROJECTS" link="about" btn-title="About" />
     <main>
         <div class="container">
             <div class="row py-5 flex-wrap">

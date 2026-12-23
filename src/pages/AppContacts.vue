@@ -1,5 +1,5 @@
 <script>
-import AppJumbostronz from "../components/AppJumbostronz.vue";
+import AppJumbotron from "../components/AppJumbotron.vue";
 import ContactForm from "../components/ContactForm.vue";
 
 export default
@@ -7,14 +7,14 @@ export default
         name: 'AppContacts',
         components:
         {
-            AppJumbostronz,
+            AppJumbotron,
             ContactForm
         }
     }
 </script>
 
 <template>
-    <AppJumbostronz page-title="CONTACTS" link="home" btn-title="Home" />
+    <AppJumbotron page-title="CONTACTS" link="home" btn-title="Home" />
     <ContactForm />
 </template>
 

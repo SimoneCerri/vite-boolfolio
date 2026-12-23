@@ -2,7 +2,7 @@
 
 export default
     {
-        name: 'AppJumbostronz',
+        name: 'AppJumbotron',
         props:
         {
             'pageTitle': String,

@@ -1,18 +1,18 @@
 <script>
-import AppJumbostronz from "../components/AppJumbostronz.vue";
+import AppJumbotron from "../components/AppJumbotron.vue";
 
 export default
     {
         name: 'NotFound',
         components:
         {
-            AppJumbostronz,
+            AppJumbotron,
         }
     }
 </script>
 
 <template>
-    <AppJumbostronz page-title="404 ERROR" link="home" btn-title="Home" />
+    <AppJumbotron page-title="404 ERROR" link="home" btn-title="Home" />
 </template>
 
 <style></style>
